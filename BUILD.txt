@@ -1,0 +1,37 @@
+Lean (version 4.33.1, x86_64-unknown-linux-gnu, commit 819816b2e0a3bf405af45ae5c7af2491d8f5bee6, Release)
+Checking Window.lean
+Checking Normal.lean
+'LocalSeven.normalize_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Machine.lean
+'LocalSeven.no_chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Sharp.lean
+'LocalSeven.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Ladder.lean
+'LocalSeven.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSeven.oneTwentyFive' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Gap.lean
+'LocalSeven.active_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSeven.phase121' depends on axioms: [propext, Quot.sound]
+'LocalSeven.phase49' depends on axioms: [propext, Quot.sound]
+'LocalSeven.elevenSquare' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Affine.lean
+'LocalSeven.shifted_block' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Blocks.lean
+'LocalSeven.active_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSeven.cut_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSeven.block_square' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking StateTable.lean
+'LocalSeven.Autom.stable' depends on axioms: [propext, Quot.sound]
+'LocalSeven.Autom.terminal' depends on axioms: [propext]
+Checking Autom.lean
+'LocalSeven.Autom.close' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LocalSeven.Autom.plus_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Project.lean
+'LocalSeven.Autom.projection' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Closed.lean
+'LocalSeven.Autom.excluded_hit' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Reduction.lean
+'LocalSeven.reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+Checking Refined.lean
+'LocalSeven.refined_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+All proof modules compiled and axiom reports matched.
