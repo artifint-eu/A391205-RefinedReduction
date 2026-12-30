@@ -1,0 +1,35 @@
+thresholds distinct_x_incl0=481 vectors=610 min_gap=1/6006 nearest_above_limit=123/91
+large vectors_checked=610 all_empty=True max_level_size=22 distinct_carry_starts=23 death_digit_hist=[(0, 114), (1, 135), (2, 351), (5, 2), (25, 8)]
+zero_carry states=12 prefixes=49 in_[2100,2400)=0
+special states=50
+special six=[203204, 403204] ten_count=9 ten=[203204, 200203204, 203203204, 2000203204, 3203203204, 4000203204, 5000203204, 6000203204, 6500203204]
+special pairs_checked=450 all_empty=True PASS
+finite N=1 L=1 intervals=1 direct=0
+finite N=2 L=11 intervals=11 direct=3
+finite N=3 L=11 intervals=9 direct=2
+finite N=4 L=116 intervals=107 direct=1
+finite N=5 L=116 intervals=43 direct=1
+finite N=6 L=1161 intervals=439 direct=4
+finite N=7 L=1161 intervals=51 direct=3
+finite N=8 L=11618 intervals=507 direct=4
+finite N=9 L=11618 intervals=51 direct=3
+finite N=10 L=116189 intervals=510 direct=8
+finite N=11 L=116189 intervals=51 direct=7
+finite N=12 L=1161895 intervals=514 direct=11
+finite N=13 L=1161895 intervals=51 direct=10
+finite N=14 L=11618950 intervals=509 direct=14
+finite N=15 L=11618950 intervals=51 direct=15
+finite N=16 L=116189500 intervals=504 direct=17
+finite N=17 L=116189500 intervals=51 direct=14
+finite N=18 L=1161895003 intervals=510 direct=24
+finite N=19 L=1161895003 intervals=51 direct=22
+finite N=20 L=11618950038 intervals=511 direct=43
+finite N=21 L=11618950038 intervals=51 direct=26
+finite N=22 L=116189500386 intervals=512 direct=50
+finite N=23 L=116189500386 intervals=51 direct=45
+finite N=24 L=1161895003862 intervals=506 direct=106
+finite N=25 L=1161895003862 intervals=51 direct=52
+finite total_intervals=5703 total_direct=485
+boundary multi_threshold_groups=72 max_group=13
+boundary tests PASS
+ALL INDEPENDENT CHECKS PASS

@@ -1,0 +1,3 @@
+done 610 CacheInfo(hits=1428, misses=23, maxsize=None, currsize=23)
+thresholds 481 vectors 610
+zero carry 12 49

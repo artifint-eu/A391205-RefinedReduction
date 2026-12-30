@@ -1,0 +1,18 @@
+windows numeric ok
+automaton states 12
+automaton zero-transition ok
+negative digits 1 survivors mod1000 100
+negative digits 2 survivors mod1000 10
+negative digits 3 survivors mod1000 0
+rest 3 3 True
+rest 4 4 True
+rest 5 3 True
+rest 6 3 True
+rest 7 1 True
+rest 8 4 True
+rest 9 2 True
+thresholds<=25/91 99 25/91
+a=1 seven True
+3T-1 block==T-24 True
+5T-1 block==3375 True
+PASS independent

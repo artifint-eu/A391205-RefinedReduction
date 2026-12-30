@@ -1,0 +1,66 @@
+Upper1-v2 Lean этап 1, 2026-12-30, Lean 4.33.1, Mathlib 0df444a
+== Core
+'hasSeven_ten_mul' depends on axioms: [propext, Classical.choice, Quot.sound]
+'bound_preserved' depends on axioms: [propext, Classical.choice, Quot.sound]
+'window_low' depends on axioms: [propext]
+'window_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+exit=0 elapsed=7s
+== Thresholds
+(609, 610, 481)
+true
+true
+'checkA4_true' depends on axioms: [propext, Quot.sound, checkA4_true._native.native_decide.ax_1_1]
+'checkGap_true' depends on axioms: [propext, Quot.sound, checkGap_true._native.native_decide.ax_1_1]
+exit=0 elapsed=5s
+== Carry
+/home/hatch/workspace/math/oeis-a391205/session7/upper1-v2/Upper1-v2-Lean/Carry.lean:42:19: warning: This simp argument is unused:
+  List.zip_cons_cons
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.all_cons, Bool.and_eq_true] at hall
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+12
+true
+50
+true
+'step_invariant' depends on axioms: [propext, Quot.sound]
+'closure28_closed' depends on axioms: [propext]
+exit=0 elapsed=23s
+Проба: kernel decide на checkA4/checkGap застревает (mergeSort/getLast! не редуцируются ядром); native_decide проходит, аксиома *_native.native_decide.ax (Lean.ofReduceBool), в финальную теорему без согласования Andy не вносить. Kernel decide на замыканиях Carry (12/50 состояний) проходит, аксиомы [propext].
+
+Upper1-v2 Lean этап 2, 2026-12-30, Lean 4.33.1, Mathlib 0df444a
+Решение Andy: kernel сначала, native_decide как чекпойнт, цель kernel-only.
+== Thresholds (структурная перепись)
+insertion sort, vectorsAux, без mergeSort/getLast!/contains/tail!
+#eval (609, 610, 481), checkA4=true, checkGap=true
+kernel decide: maxRecDepth; maxRecDepth 100000: heartbeat timeout whnf ~2м21с;
+maxHeartbeats 0: >9 мин остановлен; decide +kernel: OOM exit 137, 4м12с.
+checkA4_true/checkGap_true: native_decide чекпойнт, аксиомы
+[propext, *_native.native_decide.ax_1_1]. В upper1_v2 не входят.
+== Large (B, N>=26 неособая)
+9757 интервально-согласованных кортежей (eps=1e-8), checkAll native_decide.
+kernel decide checkAll: maxRecDepth 2м25с; +maxRecDepth heartbeat 1м59с;
++maxHeartbeats 0: >6 мин, RSS рос, остановлен.
+large_case_of_mem аксиомы: [propext, Classical.choice, Quot.sound,
+checkAll_true._native.native_decide.ax_1_1]
+Компиляция: LargeCheck 3м26с, LargeAux 1м41с, LargeSurvives 22с, Large 52с.
+== BBounds (A3 связка)
+carryB_interval loK<=q<=hiK, bvec_mem_tuples, clean_windows, large_case_full.
+Компиляция exit 0, 48с wall / 32с user. Только push_neg deprecation warnings.
+== Finite (D, N<=25)
+checkN_1..25 native_decide; kernel тянет N=1..5 ([propext], ~43с user),
+decide +kernel N=13 OOM 5м44с. finite_case аксиомы: стандартные +
+25 checkN_i._native.native_decide.ax_1_1. Компиляция 28с.
+== Special (C, r%10^10=2)
+kernel: levelA_six, levelA_ten, замыкание 50 (Carry).
+native: levelC_empty_all (kernel heartbeat, maxHeartbeats 1600000 OOM).
+special_case аксиомы: [propext, Classical.choice, Quot.sound,
+levelC_empty_all._native.native_decide.ax_1_1]. Компиляция 54с.
+== Upper1v2 (итог ТЗ §2)
+upper1_v2 доказана, exit 0, 5с, без sorry/admit, sorryAx нет.
+Аксиомы: [propext, Classical.choice, Quot.sound,
+checkAll_true._native.native_decide.ax_1_1,
+checkN_1..checkN_25._native.native_decide.ax_1_1 (25 шт),
+levelC_empty_all._native.native_decide.ax_1_1]
+Итого 27 native-сертификатов; kernel-only — открытая цель.

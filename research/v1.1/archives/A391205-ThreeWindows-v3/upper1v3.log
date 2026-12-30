@@ -1,0 +1,48 @@
+level 1 6
+level 2 8
+level 3 5
+level 4 3
+level 5 8
+level 6 10
+level 7 10
+level 8 10
+level 9 10
+level 10 10
+induction 7 6 [-70, -64, -46, -40, -34, -22, -16, -10, -4]
+induction 2 1 [-1]
+tail 7 6 1 [90000, 59049, 15584, 2282, 536, 158, 50, 33, 29, 21, 20, 0, 0, 0, 0]
+tail 7 6 10 [90000, 59049, 19887, 2745, 660, 169, 53, 34, 29, 20, 20, 0, 0, 0, 0]
+tail 2 1 1 [10000, 6561, 2497, 363, 84, 20, 10, 4, 3, 3, 0, 0, 0, 0, 0]
+tail 2 1 10 [10000, 6561, 2863, 392, 104, 23, 9, 4, 3, 3, 0, 0, 0, 0, 0]
+small 0 10 1
+small 1 1 1
+small 1 10 0
+small 2 1 0
+small 2 10 0
+small 3 1 1
+small 3 10 0
+small 4 1 0
+small 4 10 0
+small 5 1 0
+small 5 10 0
+small 6 1 0
+small 6 10 0
+small 7 1 0
+small 7 10 0
+small 8 1 0
+small 8 10 0
+small 9 1 0
+small 9 10 0
+small 10 1 0
+small 10 10 0
+small 11 1 0
+small 11 10 0
+small 12 1 0
+small 12 10 0
+small 13 1 0
+small 13 10 0
+small 14 1 0
+small 14 10 0
+small 15 1 0
+small 15 10 0
+PASS

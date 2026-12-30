@@ -1,0 +1,86 @@
+census 12 28states 12
+z<1 filt empty
+28-form five digits ok
+records 1 5
+records 2 4
+records 3 2
+records 4 3
+records 5 2
+records 6 3
+records 7 2
+records 8 3
+records 9 2
+records 10 3
+records 11 2
+records 12 3
+tiny finish ok
+formula checks ok
+179 179 49
+positive integer part 0
+small 0 1 0
+small 1 1 0
+small 2 1 0
+small 3 1 0
+small 4 2 0
+small 5 11 0
+small 6 20 0
+small 7 27 0
+small 8 39 0
+small 9 53 0
+small 10 64 0
+small 11 77 0
+small 12 81 0
+small 13 99 0
+small 14 102 0
+small 15 121 0
+small 16 134 0
+small 17 153 0
+small 18 154 0
+small 19 151 0
+small 20 152 0
+small 21 164 0
+small 22 165 0
+small 23 176 0
+small 24 174 0
+CORE PASS
+H 25 depth 4 left 0
+H 26 depth 4 left 0
+H 27 depth 4 left 0
+H 28 depth 4 left 0
+H 29 depth 4 left 0
+H 30 depth 4 left 0
+H 31 depth 4 left 0
+H 32 depth 4 left 0
+H 33 depth 4 left 0
+H 34 depth 4 left 0
+H 35 depth 19 left 0
+H 36 depth 4 left 0
+H 37 depth 20 left 0
+H 38 depth 4 left 0
+H 39 depth 21 left 0
+H 40 depth 4 left 0
+H 41 depth 22 left 0
+H 42 depth 4 left 0
+H 43 depth 23 left 0
+H 44 depth 4 left 0
+H 45 depth 24 left 0
+H 46 depth 4 left 0
+H 47 depth 25 left 0
+H 48 depth 4 left 0
+H 49 depth 26 left 0
+H 50 depth 4 left 0
+H 51 depth 27 left 0
+H 52 depth 4 left 0
+H 53 depth 28 left 0
+H 54 depth 4 left 0
+H 55 depth 29 left 0
+H 56 depth 4 left 0
+H 57 depth 30 left 0
+H 58 depth 4 left 0
+H 59 depth 31 left 0
+H 60 depth 4 left 0
+H 61 depth 32 left 0
+H 62 depth 4 left 0
+H 63 depth 33 left 0
+H 64 depth 4 left 0
+FULL PASS
